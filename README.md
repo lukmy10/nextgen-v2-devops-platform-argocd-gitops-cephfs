@@ -383,6 +383,14 @@ Planned upgrades to further expand this platform:
 
 ---
 
+## 🔗 Related Projects (Standalone CLI Edition)
+
+Need to run individual components (Kubernetes bootstrap, OS hardening, Rook-Ceph, Jenkins CI, or Argo CD) **without Terraform or Ansible** on existing bare-metal servers or VPS instances?
+
+* 👉 **[devops-k8s-toolkit](https://github.com/lukmy10/devops-k8s-toolkit)** — Modular, idempotent, and non-interactive Bash CLI toolkit with built-in GitHub Actions linting (`ShellCheck`, `yamllint`, `xmllint`) for existing Ubuntu/Debian environments.
+
+---
+
 ## 📄 License
 
 This project is open-source and available under the terms of the [Apache License 2.0](LICENSE).
