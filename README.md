@@ -389,6 +389,8 @@ Need to run individual components (Kubernetes bootstrap, OS hardening, Rook-Ceph
 
 * 👉 **[devops-k8s-toolkit](https://github.com/lukmy10/devops-k8s-toolkit)** — Modular, idempotent, and non-interactive Bash CLI toolkit with built-in GitHub Actions linting (`ShellCheck`, `yamllint`, `xmllint`) for existing Ubuntu/Debian environments.
 
+* 👉 **[k8s-nginx-ingress-ip-routing](https://github.com/lukmy10/k8s-nginx-ingress-ip-routing)** — Standalone NGINX Ingress Controller (`DaemonSet` / `hostNetwork`) installation and hostless IP-based routing manifest tailored for the RWO (`jenkins` namespace) profile.
+
 ---
 
 ## 📄 License
