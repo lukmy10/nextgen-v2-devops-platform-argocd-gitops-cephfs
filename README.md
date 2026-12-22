@@ -2,6 +2,8 @@
 
 > 🎥 **Live Deployment Demo:** Watch the full end-to-end walkthrough on YouTube — [One-Click Multi-Cloud DevOps Platform: Terraform, Ansible, K8s, Rook Ceph & Argo CD](https://www.youtube.com/watch?v=5X__PRHBVrg)
 
+---
+
 🚀 **One-click end-to-end DevOps platform deployment across AWS and DigitalOcean.** The entire infrastructure, enterprise-grade storage (RWX & RWO), dynamic cloud firewalling, node security hardening, and platform lifecycle is fully orchestrated via Ansible (with Terraform executed internally) on your choice of **Amazon Web Services (AWS)** or **DigitalOcean**.
 
 This next-generation iteration bootstraps a Kubernetes (K8s) cluster, applies automated OS-level security hardening, deploys a high-availability Rook Ceph storage layer supporting both shared filesystem (`ReadWriteMany`) and block (`ReadWriteOnce`) volumes, an Argo CD GitOps engine, and a Jenkins server from scratch using a modular Bash script pipeline—automatically provisioning application build jobs via the Jenkins API and preparing declarative storage volumes.
